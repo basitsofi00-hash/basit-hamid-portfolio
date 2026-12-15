@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Basit Hamid Sofi - Portfolio</title>
+  <meta name="description" content="Portfolio of Basit Hamid Sofi, MBA student in Corporate Finance and Business Analytics.">
+  <style>
+    :root { --bg:#f7f5fc; --card:#fff; --text:#1b1530; --muted:#68617e; --purple:#7046bb; --gold:#dda82f; --border:#e5def1; }
+    :root.dark { --bg:#110d20; --card:#1b152b; --text:#f4f0fb; --muted:#b5abc7; --purple:#ac91ef; --gold:#f0c45a; --border:#33294a; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif; background:var(--bg); color:var(--text); }
+    nav { position:sticky; top:0; z-index:10; display:flex; align-items:center; gap:22px; padding:13px 6%; background:color-mix(in srgb,var(--bg) 88%,transparent); backdrop-filter:blur(12px); border-bottom:1px solid var(--border); }
+    nav b { margin-right:auto; color:var(--purple); } nav a { color:var(--muted); text-decoration:none; font-size:14px; } nav a:hover { color:var(--purple); }
+    #theme { border:1px solid var(--border); border-radius:50%; width:36px; height:36px; background:var(--card); color:var(--text); cursor:pointer; }
+    section { max-width:1100px; margin:auto; padding:72px 6%; }
+    .hero { min-height:82vh; display:grid; grid-template-columns:1.4fr .6fr; gap:30px; align-items:center; }
+    .eyebrow { color:var(--purple); font-weight:800; letter-spacing:.12em; font-size:13px; }
+    h1 { font-size:clamp(42px,7vw,72px); line-height:1.02; margin:10px 0 12px; }
+    h1 span { color:var(--purple); } h2 { font-size:clamp(28px,4vw,40px); margin:0 0 24px; } h2 span { color:var(--purple); }
+    .lead { color:var(--muted); max-width:600px; font-size:18px; }
+    .portrait { width:min(260px,70vw); aspect-ratio:1; margin:auto; border-radius:50%; display:grid; place-items:center; font-size:82px; font-weight:800; color:#fff; background:linear-gradient(145deg,var(--purple),#302557); border:5px solid var(--card); box-shadow:0 0 0 3px var(--purple),0 24px 55px #7046bb44; }
+    .button { display:inline-block; margin:12px 8px 0 0; padding:11px 20px; border-radius:24px; background:var(--purple); color:white; text-decoration:none; font-weight:700; }
+    .button.secondary { background:transparent; color:var(--purple); border:1px solid var(--purple); }
+    .stats,.grid,.projects { display:grid; gap:16px; } .stats { grid-template-columns:repeat(4,1fr); } .grid { grid-template-columns:repeat(2,1fr); } .projects { grid-template-columns:repeat(2,1fr); }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:18px; padding:22px; }
+    .stats .card { text-align:center; } .stats b { display:block; color:var(--purple); font-size:34px; } .stats span { color:var(--muted); font-size:13px; }
+    .tag { color:var(--purple); font-weight:800; font-size:12px; letter-spacing:.04em; }
+    h3 { margin:8px 0; }
+    ul { margin:10px 0 0; padding-left:20px; } li { margin:7px 0; color:var(--muted); }
+    .timeline { border-left:2px solid var(--border); margin-left:8px; padding-left:24px; }
+    .timeline .card { margin-bottom:14px; } .timeline small { color:var(--purple); font-weight:800; }
+    .project-meta { display:flex; flex-wrap:wrap; gap:10px; margin:16px 0; } .project-meta span { background:var(--bg); border-radius:10px; padding:10px 12px; }
+    .chips { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:16px; } .chip { border:1px solid var(--border); border-radius:20px; background:var(--card); color:var(--text); padding:6px 12px; }
+    .certs { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; } .cert { padding:14px; } .cert small { display:block; color:var(--muted); }
+    footer { text-align:center; color:var(--muted); border-top:1px solid var(--border); padding:28px; }
+    @media(max-width:760px) { nav { gap:12px; overflow-x:auto; } nav a { white-space:nowrap; } .hero { grid-template-columns:1fr; text-align:center; } .portrait { order:-1; width:190px; font-size:58px; } .stats { grid-template-columns:repeat(2,1fr); } .grid,.projects,.certs { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <nav><b>BHS</b><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a><button id="theme" aria-label="Toggle theme">◐</button></nav>
+  <section class="hero">
+    <div><span class="eyebrow">HELLO, I'M</span><h1>Basit Hamid <span>Sofi</span></h1><p class="lead">Pharmacy professional turned MBA student, turning data into clear business decisions through corporate finance, analytics and plain-language communication.</p><a class="button" href="#projects">View projects</a><a class="button secondary" href="#contact">Get in touch</a></div>
+    <div class="portrait" aria-label="Basit Hamid Sofi">BHS</div>
+  </section>
+  <section id="about"><h2>About <span>me</span></h2><div class="stats"><div class="card"><b>3+</b><span>Years in pharmacy retail and data</span></div><div class="card"><b>14</b><span>Certifications earned</span></div><div class="card"><b>2</b><span>Research projects</span></div><div class="card"><b>3</b><span>Languages spoken</span></div></div><p class="lead">Pharmacy taught me accuracy, discretion with sensitive information and how to explain complex details clearly. At Lovely Professional University, I am building on that discipline through an MBA major in Corporate Finance and Business Analytics. I speak English, Hindi and Kashmiri.</p></section>
+  <section id="skills"><h2>Skills &amp; <span>tools</span></h2><div class="grid"><div class="card"><h3>Core strengths</h3><ul><li>Communication</li><li>Data cleaning</li><li>Excel and dashboards</li><li>Business analysis</li><li>Financial analysis</li></ul></div><div class="card"><h3>Growing toolkit</h3><ul><li>PowerShell data handling</li><li>AI literacy and prompt engineering</li><li>Agentic AI and cybersecurity</li><li>Design thinking and UX/UI</li><li>Marketing analytics and valuation</li></ul></div></div></section>
+  <section id="experience"><h2>Experience &amp; <span>education</span></h2><div class="timeline"><div class="card"><small>Aug 2026 - Present</small><h3>MBA, Lovely Professional University</h3><p>Major in Corporate Finance and Business Analytics. Projects include digital payments growth in India and financial analysis of ACC Limited.</p></div><div class="card"><small>Mar 2022 - Aug 2026</small><h3>Wellness Medicate, Chemists &amp; Druggists</h3><p>Used sales, inventory and customer-demand data to identify trends and support business decisions.</p></div><div class="card"><small>Mar 2019 - Aug 2022</small><h3>Freelancer, Directly.Inc</h3><p>Supported customers worldwide through accurate troubleshooting and clear documentation.</p></div><div class="card"><small>Aug 2018 - Jun 2022</small><h3>B.Pharm, Oriental Institute of Science and Technology</h3><p>Pharmaceutical analysis, biostatistics and pharmacology. Project: prescription auditing of antibiotic use at GMC Baramulla.</p></div></div></section>
+  <section id="projects"><h2>Featured <span>projects</span></h2><div class="projects"><article class="card"><span class="tag">PROJECT 01 · EQUITY &amp; FINANCIAL ANALYSIS</span><h3>Financial Analysis of ACC Limited</h3><p>FY26 versus FY25 for the Adani Group cement major.</p><div class="project-meta"><span><b>₹25,962 Cr</b><br>Revenue FY26</span><span><b>+18%</b><br>YoY growth</span><span><b>11.4%</b><br>EBITDA margin</span></div><ul><li>Revenue rose 18% to ₹25,962 crore.</li><li>EBITDA margin declined from 14.0% to 11.4%.</li><li>ACC remained debt-free, with a strong net worth and cash position.</li></ul></article><article class="card"><span class="tag">PROJECT 02 · FINTECH &amp; MARKET RESEARCH</span><h3>Rapid Growth of Digital Payments in India</h3><p>How UPI became the default way India pays.</p><div class="project-meta"><span><b>25.47 Bn</b><br>UPI transactions in Oct 2026</span><span><b>₹31.53 L Cr</b><br>Transaction value</span><span><b>86.7%</b><br>Payment volume share</span></div><ul><li>UPI reached 25.47 billion monthly transactions in October 2026.</li><li>Nearly nine of every ten payment transactions were through UPI in H1 2026.</li><li>Future growth depends on sustainability, monetisation and resilience.</li></ul></article></div></section>
+  <section id="certifications"><h2>Certifications <span>(14)</span></h2><div class="chips"><button class="chip" data-filter="all">All</button><button class="chip" data-filter="ey">EY</button><button class="chip" data-filter="linkedin">LinkedIn Learning</button></div><div class="certs"><div class="card cert" data-source="ey">Agentic AI<small>EY · Dec 2026</small></div><div class="card cert" data-source="ey">AI in Creativity<small>EY · Nov 2026</small></div><div class="card cert" data-source="ey">AI for Productivity<small>EY · Nov 2026</small></div><div class="card cert" data-source="ey">AI in Spreadsheets<small>EY · Nov 2026</small></div><div class="card cert" data-source="ey">AI Literacy Essentials<small>EY · Nov 2026</small></div><div class="card cert" data-source="ey">AI Powered Cybersecurity<small>EY · Dec 2026</small></div><div class="card cert" data-source="ey">Design Thinking &amp; UX/UI Fundamentals<small>EY · Dec 2026</small></div><div class="card cert" data-source="ey">Prompt Engineering for Study and Work<small>EY · Nov 2026</small></div><div class="card cert" data-source="linkedin">Advanced PowerShell: Data Mastery<small>LinkedIn Learning</small></div><div class="card cert" data-source="linkedin">Data Literacy in an AI World<small>LinkedIn Learning</small></div><div class="card cert" data-source="linkedin">Introduction to Business Valuation<small>LinkedIn Learning</small></div><div class="card cert" data-source="linkedin">Marketing Analytics Foundations<small>LinkedIn Learning</small></div><div class="card cert" data-source="linkedin">Time Management Tips<small>LinkedIn Learning</small></div><div class="card cert" data-source="ey">Information &amp; Media Literacy<small>EY · Dec 2026</small></div></div></section>
+  <section id="contact"><h2>Let's <span>connect</span></h2><div class="card"><p>Open to roles in corporate finance, statistics, business analysis and communication-focused teams.</p><a class="button" href="mailto:basitsofi00@gmail.com">Email</a><a class="button secondary" href="tel:+916005111859">Call</a><a class="button secondary" href="https://www.linkedin.com/in/basit-hamid-86a23317b" target="_blank" rel="noopener">LinkedIn</a><p style="color:var(--muted)">Jalandhar, Punjab, India</p></div></section>
+  <footer>© 2026 Basit Hamid Sofi</footer>
+  <script>
+    const theme=document.getElementById('theme');
+    theme.onclick=()=>document.documentElement.classList.toggle('dark');
+    document.querySelectorAll('[data-filter]').forEach(button=>button.onclick=()=>{
+      const filter=button.dataset.filter;
+      document.querySelectorAll('.cert').forEach(cert=>cert.hidden=filter!=='all'&&cert.dataset.source!==filter);
+    });
+  </script>
+</body>
+</html>
